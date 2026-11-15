@@ -1,6 +1,29 @@
 # Flowchart Interpreter (RAPTOR)
 
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-brightgreen?logo=android&style=for-the-badge)](https://github.com/Abaymelethil/raptor-app/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+
 A mobile and web-compatible flowchart interpreter inspired by the RAPTOR flowchart environment, built with web technologies and packaged for Android using [Capacitor](https://capacitorjs.com/).
+
+---
+
+## 📥 Download Android APK
+
+You can install and run the app directly on your Android phone or tablet:
+
+| Package | Direct Download Link | Size |
+| :--- | :--- | :--- |
+| **Latest APK** | [**📲 Download raptor-app-v1.0.0.apk**](https://github.com/Abaymelethil/raptor-app/releases/latest/download/raptor-app-v1.0.0.apk) | ~4.38 MB |
+
+Or visit the [**GitHub Releases Page**](https://github.com/Abaymelethil/raptor-app/releases) for all version releases and release notes.
+
+### How to Install:
+1. Tap the download link above directly on your Android device.
+2. Once downloaded, open the `.apk` file from your notification panel or **Downloads** folder.
+3. If prompted, toggle **Allow from this source** to grant permission to install the app.
+4. Tap **Install** and open **Flowchart Interpreter**.
+
+---
 
 ## Features
 
