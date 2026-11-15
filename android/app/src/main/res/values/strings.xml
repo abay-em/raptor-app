@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Raptor_Interpreter</string>
+    <string name="title_activity_main">Flowchart Interpreter</string>
+    <string name="package_name">com.abay.raptor</string>
+    <string name="custom_url_scheme">com.abay.raptor</string>
+</resources>

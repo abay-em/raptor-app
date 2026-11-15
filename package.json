@@ -1,0 +1,3 @@
+{"name":"raptor-flowchart","version":"1.0.0","private":true,
+ "dependencies":{"@capacitor/android":"latest","@capacitor/app":"latest","@capacitor/core":"latest"},
+ "devDependencies":{"@capacitor/cli":"latest"}}
