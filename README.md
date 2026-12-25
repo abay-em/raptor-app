@@ -1,45 +1,32 @@
 # Flowchart Interpreter (RAPTOR)
 
-[Latest APK Release](https://github.com/Abaymelethil/raptor-app/releases/latest) | [License](LICENSE)
+[![Download Latest APK](https://img.shields.io/github/v/release/abay-em/raptor-app?label=Download%20Latest%20APK&style=for-the-badge)](https://github.com/abay-em/raptor-app/releases/latest/download/raptor-app-v1.0.0.apk)
+[![All Releases](https://img.shields.io/badge/All%20Releases-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/abay-em/raptor-app/releases)
 
-A lightweight flowchart interpreter inspired by the RAPTOR programming environment. Built as a single-page web app and wrapped for Android with [Capacitor](https://capacitorjs.com/).
+A flowchart interpreter inspired by RAPTOR, built as a single-page web app and wrapped for Android with [Capacitor](https://capacitorjs.com/).
 
----
+![RAPTOR Flowchart Interpreter Preview](docs/screenshots/preview.png)
 
-## Download APK
+## Install (Android APK)
 
-Pre-built Android package ready to sideload on a phone or tablet:
+1. **[Download raptor-app-v1.0.0.apk (latest)](https://github.com/abay-em/raptor-app/releases/latest/download/raptor-app-v1.0.0.apk)** (~4.38 MB) from [Releases](https://github.com/abay-em/raptor-app/releases).
+2. Open the `.apk` on your phone or tablet.
+3. If Android blocks it, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
 
-- **[raptor-app-v1.0.0.apk](https://github.com/Abaymelethil/raptor-app/releases/latest/download/raptor-app-v1.0.0.apk)** (~4.38 MB)
+## What it does
 
-All releases and previous builds are tracked on the [Releases](https://github.com/Abaymelethil/raptor-app/releases) page.
-
-### Installing on Android
-1. Download the `.apk` file directly on your device.
-2. Tap the file in your notification bar or file manager.
-3. If Android blocks it, enable "Install unknown apps" for your browser or file manager when prompted.
-4. Tap Install.
-
----
-
-## Overview
-
-The tool lets you build and run flowcharts without needing a full desktop setup:
-
-- **Flowchart components**: Assignment, procedure calls, user inputs, console outputs, if/else branches, and loops.
-- **Execution**: Run continuously with adjustable speed, or single-step through each node with active node highlights.
-- **State inspector**: Watch variables change value in real-time as statements execute, with an interactive text console for input and output.
-- **Subroutines**: Multi-tab workspace supporting `main` and custom procedures with parameters.
-- **Storage**: Save and load flowchart files locally in browser storage.
-
----
+- **Flowchart blocks**: Assignment, procedure calls, user inputs, console outputs, if/else branches, and loops.
+- **Step or run**: Run continuously with a speed slider, or step node by node with active highlights.
+- **Variable watch & console**: See variables update live as statements execute, with a console for input/output.
+- **Subroutines**: Multi-tab workspace with `main` and custom procedures with parameters.
+- **Local saves**: Save and load flowcharts in browser storage.
 
 ## Project Layout
 
 ```text
-├── android/            # Capacitor-generated Android project
+├── android/            # Capacitor Android project
 ├── www/
-│   └── index.html      # Flowchart editor, SVG renderer, and interpreter runtime
+│   └── index.html      # Flowchart editor, SVG renderer, and interpreter
 ├── capacitor.config.json
 ├── package.json
 └── LICENSE
@@ -48,13 +35,15 @@ The tool lets you build and run flowcharts without needing a full desktop setup:
 ## Running Locally
 
 ### Web
-You can open `www/index.html` directly in any modern browser, or run a local static server:
+
+Open `www/index.html` in a browser, or serve it:
 
 ```bash
 npx serve www
 ```
 
 ### Android Build
+
 Requires Node.js 20+ and Android Studio:
 
 ```bash
@@ -63,9 +52,8 @@ npx cap sync android
 npx cap open android
 ```
 
-From Android Studio:
-- Select **Build > Build Bundle(s) / APK(s) > Build APK(s)**, or connect a phone with USB debugging enabled and hit Run.
+In Android Studio, go to **Build > Build Bundle(s) / APK(s) > Build APK(s)** or run directly on a connected device.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+MIT. See [LICENSE](LICENSE).
